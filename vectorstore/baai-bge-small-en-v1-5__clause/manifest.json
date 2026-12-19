@@ -1,0 +1,11 @@
+{
+  "embedding_model": "BAAI/bge-small-en-v1.5",
+  "strategy": "clause",
+  "chunk_size": 1000,
+  "chunk_overlap": 200,
+  "pages_loaded": 285,
+  "num_chunks": 1257,
+  "avg_chars": 714,
+  "min_chars": 44,
+  "max_chars": 1000
+}

@@ -1,0 +1,99 @@
+{
+  "description": "Evaluation set for the UK Public Procurement and Tender Assistant.",
+  "questions": [
+    {
+      "id": "Q01",
+      "category": "deadline",
+      "question": "What is the submission deadline for the facilities support tender?",
+      "expected_answer": "Completed tenders must be submitted by 12:00 noon on 12 February 2027.",
+      "relevant_doc_types": ["tenders"],
+      "relevant_docs": ["tender_1"],
+      "evidence_keywords": ["12 February 2027"],
+      "answerable": true
+    },
+    {
+      "id": "Q02",
+      "category": "eligibility",
+      "question": "How many similar contracts must a tenderer provide evidence of?",
+      "expected_answer": "The tenderer must provide details of at least two similar contracts.",
+      "relevant_doc_types": ["tenders"],
+      "relevant_docs": ["tender_1"],
+      "evidence_keywords": ["two similar contracts"],
+      "answerable": true
+    },
+    {
+      "id": "Q03",
+      "category": "insurance",
+      "question": "What public liability insurance must the tenderer have?",
+      "expected_answer": "The tenderer must provide evidence of public liability insurance of at least £5 million.",
+      "relevant_doc_types": ["tenders"],
+      "relevant_docs": ["tender_1"],
+      "evidence_keywords": ["£5 million"],
+      "answerable": true
+    },
+    {
+      "id": "Q04",
+      "category": "evaluation",
+      "question": "What percentage weighting is given to price?",
+      "expected_answer": "Price has a weighting of 25 percent.",
+      "relevant_doc_types": ["tenders"],
+      "relevant_docs": ["tender_1"],
+      "evidence_keywords": ["Price", "25%"],
+      "answerable": true
+    },
+    {
+      "id": "Q05",
+      "category": "evaluation",
+      "question": "What is the most important award criterion?",
+      "expected_answer": "Quality and technical approach is the most important criterion, with a weighting of 40 percent.",
+      "relevant_doc_types": ["tenders"],
+      "relevant_docs": ["tender_1"],
+      "evidence_keywords": ["Quality and technical approach", "40%"],
+      "answerable": true
+    },
+    {
+      "id": "Q06",
+      "category": "clarification",
+      "question": "When is the deadline for clarification questions?",
+      "expected_answer": "Clarification questions must be submitted by 12:00 noon on 29 January 2027.",
+      "relevant_doc_types": ["tenders"],
+      "relevant_docs": ["tender_1"],
+      "evidence_keywords": ["29 January 2027"],
+      "answerable": true
+    },
+    {
+      "id": "Q07",
+      "category": "security",
+      "question": "Is a bid security or performance bond required?",
+      "expected_answer": "No bid security or performance bond is required under the sample tender.",
+      "relevant_doc_types": ["tenders"],
+      "relevant_docs": ["tender_1"],
+      "evidence_keywords": ["No bid security", "performance bond"],
+      "answerable": true
+    },
+    {
+      "id": "Q08",
+      "category": "supplier guidance",
+      "question": "What should suppliers do before submitting a tender?",
+      "expected_answer": "Suppliers should read the complete procurement notice and all associated tender documents.",
+      "relevant_doc_types": ["guidance"],
+      "relevant_docs": ["sample_central"],
+      "evidence_keywords": ["read the complete procurement notice"],
+      "answerable": true
+    },
+    {
+      "id": "Q09",
+      "category": "unsupported",
+      "question": "What is the VAT rate for this procurement?",
+      "expected_answer": "I could not find this in the provided procurement documents.",
+      "answerable": false
+    },
+    {
+      "id": "Q10",
+      "category": "unsupported",
+      "question": "What penalty applies if the supplier delivers late?",
+      "expected_answer": "I could not find this in the provided procurement documents.",
+      "answerable": false
+    }
+  ]
+}

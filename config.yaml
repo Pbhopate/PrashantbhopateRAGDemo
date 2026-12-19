@@ -1,0 +1,46 @@
+# Public Procurement & Tender Assistant -- configuration
+
+paths:
+  docs_dir: data/docs                       # sub-folders become the doc_type: manuals / handbooks / tenders
+  eval_questions: evaluation_questions.json
+  results_dir: results
+
+chunking:
+  strategy: clause          # fixed | recursive | sentence | clause  (final choice: see PROJECT_REPORT.md)
+  chunk_size: 1000
+  chunk_overlap: 200
+
+embeddings:
+  model_name: "BAAI/bge-small-en-v1.5"                    # NEW model (384-d)
+  baseline_model_name: "sentence-transformers/all-MiniLM-L6-v2"   # ORIGINAL model from the fitness project (384-d)
+  normalize: true
+
+vectordb:
+  type: faiss
+  persist_directory: ./vectorstore          # one sub-folder per (model, strategy)
+
+retrieval:
+  top_k: 4                  # chunks used for generation
+  pool_size: 10             # candidates retrieved and judged for search evaluation
+
+llm:
+  provider: openai
+  model: gpt-4.1-mini
+  temperature: 0.0
+
+evaluation:
+  search_thresholds:        # a search attempt PASSES only if all are met
+    mrr_min: 0.5            # first relevant chunk should be in the top 2
+    precision_min: 0.5      # at least half of the top_k chunks relevant
+  answer_thresholds:        # an answer PASSES only if all are met
+    grounding_min: 80       # % of cited passages that really support the answer
+    fp_max: 10              # max % of claims not supported by the passages
+    relevance_min: 1        # answer must directly address the question
+  retry:
+    max_search_retries: 2
+    max_answer_retries: 2
+    search_retry_changes: [rewrite_query, increase_top_k]   # one change per retry, in this order
+    top_k_increment: 2
+
+app:
+  log_level: INFO

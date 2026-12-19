@@ -1,0 +1,25 @@
+# Install PyTorch (CPU) first so pip does not pick a different build:
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+
+# LangChain / LangGraph
+langchain>=0.3.0
+langchain-core>=0.3.0
+langchain-community>=0.3.0
+langchain-openai>=0.2.0
+langchain-text-splitters>=0.3.0
+langgraph>=0.2.0
+# langchain-huggingface>=0.1.0     # optional: removes the HuggingFaceEmbeddings deprecation warning
+
+# Vector store + embeddings
+faiss-cpu>=1.8.0
+sentence-transformers>=3.0.0
+
+# Documents
+pypdf>=4.0.0
+
+# Config and utilities
+pyyaml>=6.0
+python-dotenv>=1.0.0
+rapidfuzz>=3.0.0          # Fuzzy answer metric (falls back to difflib if missing)
+tqdm>=4.66.0
+colorama>=0.4.6

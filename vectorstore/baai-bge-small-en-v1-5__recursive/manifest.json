@@ -1,0 +1,11 @@
+{
+  "embedding_model": "BAAI/bge-small-en-v1.5",
+  "strategy": "recursive",
+  "chunk_size": 1000,
+  "chunk_overlap": 200,
+  "pages_loaded": 285,
+  "num_chunks": 1136,
+  "avg_chars": 866,
+  "min_chars": 108,
+  "max_chars": 999
+}
